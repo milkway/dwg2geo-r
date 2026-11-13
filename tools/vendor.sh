@@ -25,3 +25,5 @@ rm -f vendor-config.toml.bak
 tar cJf vendor.tar.xz vendor vendor-config.toml
 rm -rf vendor
 echo "wrote src/rust/vendor.tar.xz ($(du -h vendor.tar.xz | cut -f1))"
+# Refresh inst/AUTHORS and inst/COPYRIGHTS from the crates just vendored.
+python3 ../../tools/make-copyrights.py

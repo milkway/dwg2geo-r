@@ -8,7 +8,7 @@
 \description{
 \if{html}{\figure{logo.svg}{options: style='float: right' alt='logo' width='120'}}
 
-Converts engineering 'DWG' drawings ('AutoCAD' 2013+ format) to 'GeoJSON' entirely in-process, with no 'CAD' software, 'LibreDWG', or 'GDAL' required. Wraps the pure-Rust 'dwg2geo' conversion core \url{https://github.com/milkway/dwg2geo}: every feature carries resolved 'CAD' style metadata (layer, colour, line weight, text), skipped and failed entities are reported with reasons, and the output is deterministic: the same bytes always produce byte-identical 'GeoJSON'. Coordinates are kept in the drawing's local system; the package never guesses a coordinate reference system.
+Converts engineering 'DWG' drawings ('AutoCAD' 2013+ format) to 'GeoJSON' entirely in-process, with no 'CAD' software, 'LibreDWG', or 'GDAL' required. Wraps the pure-Rust 'dwg2geo' conversion core \url{https://github.com/milkway/dwg2geo}, which reads the 'DWG' format with the third-party 'acadrust' library by Hakan AK \url{https://github.com/hakanaktt/acadrust} (Mozilla Public License 2.0), bundled with the package: every feature carries resolved 'CAD' style metadata (layer, colour, line weight, text), skipped and failed entities are reported with reasons, and the output is deterministic: the same bytes always produce byte-identical 'GeoJSON'. Coordinates are kept in the drawing's local system; the package never guesses a coordinate reference system. Not affiliated with 'Autodesk'; 'DWG' and 'AutoCAD' are trademarks of 'Autodesk, Inc.'.
 }
 \seealso{
 Useful links:
@@ -28,6 +28,12 @@ Authors:
   \item Raydonal Ospina \email{raydonal@castlab.org} (\href{https://orcid.org/0000-0002-9884-9090}{ORCID})
   \item Hugo Vasconcelos \email{hugo.vasconcelos@ufpe.br} (\href{https://orcid.org/0000-0001-6249-0920}{ORCID})
   \item Diogo Bezerra \email{diogo.bezerra@ufpe.br} (\href{https://orcid.org/0000-0002-1216-8674}{ORCID})
+}
+
+Other contributors:
+\itemize{
+  \item Hakan AK (Author of the bundled 'acadrust' Rust crate, which reads the 'DWG' format (MPL-2.0)) [copyright holder]
+  \item Authors of the vendored Rust crates (see inst/AUTHORS) [copyright holder]
 }
 
 }

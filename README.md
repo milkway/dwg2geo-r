@@ -9,7 +9,12 @@
 Convert engineering **DWG drawings to auditable GeoJSON** from R, with no CAD
 software, LibreDWG, or GDAL required. dwg2geo wraps the pure-Rust
 [dwg2geo](https://github.com/milkway/dwg2geo) conversion core as a native
-extension:
+extension. The DWG file format itself is read by
+[acadrust](https://github.com/hakanaktt/acadrust), a third-party Rust library
+by Hakan AK (MPL-2.0) that dwg2geo builds on; see
+[License and credits](#license-and-credits).
+
+What dwg2geo adds on top:
 
 - every feature carries resolved CAD style metadata (`layer`, `color_rgb`,
   `color_index`, `linetype`, `lineweight_mm`, text properties);
@@ -94,8 +99,29 @@ The same audited core is available everywhere:
 [browser app](https://milkway.github.io/dwg2geo-app/) (upload a DWG and see
 it on a map, entirely client-side).
 
-## License
+## License and credits
 
-MIT © André Leite. The bundled conversion core is MIT; its only
-weak-copyleft dependency is [acadrust](https://docs.rs/acadrust)
-(MPL-2.0).
+MIT © André Leite (see `LICENSE`). The bundled dwg2geo conversion core is
+MIT, by the same authors.
+
+The package bundles and statically links third-party code, which remains the
+copyright of its authors:
+
+- [acadrust](https://github.com/hakanaktt/acadrust) by Hakan AK reads the DWG
+  format. It is distributed under the
+  [Mozilla Public License 2.0](https://www.mozilla.org/MPL/2.0/) and used
+  unmodified; its source is included in the source package
+  (`vendor/acadrust` inside `src/rust/vendor.tar.xz`) and available from
+  [crates.io](https://crates.io/crates/acadrust) and its repository.
+- The other Rust crates the core depends on are vendored in the same archive.
+  Most are used under the MIT license; a few are available only under
+  Apache-2.0, BSD-3-Clause or Unicode-3.0.
+
+[`inst/AUTHORS`](https://github.com/milkway/dwg2geo-r/blob/main/inst/AUTHORS)
+lists every bundled crate with its version, license and copyright holders, and
+[`inst/COPYRIGHTS`](https://github.com/milkway/dwg2geo-r/blob/main/inst/COPYRIGHTS)
+reproduces the MPL-2.0 text and the notices of the crates that are not under
+MIT.
+
+dwg2geo is not affiliated with, sponsored by or endorsed by Autodesk, Inc. or
+by the acadrust project. DWG and AutoCAD are trademarks of Autodesk, Inc.

@@ -19,6 +19,18 @@ home:
     Convert engineering DWG drawings to GeoJSON entirely in-process, with CAD
     style metadata, per-entity diagnostics, and deterministic output.
 
+footer:
+  structure:
+    left: [developed_by, third_party]
+    right: built_with
+  components:
+    third_party: >
+      DWG reading by [acadrust](https://github.com/hakanaktt/acadrust),
+      © Hakan AK, MPL-2.0. Not affiliated with Autodesk; DWG and AutoCAD are
+      trademarks of Autodesk, Inc. Credits for all bundled code:
+      [AUTHORS](https://github.com/milkway/dwg2geo-r/blob/main/inst/AUTHORS),
+      [COPYRIGHTS](https://github.com/milkway/dwg2geo-r/blob/main/inst/COPYRIGHTS).
+
 navbar:
   structure:
     left: [intro, reference, news]
