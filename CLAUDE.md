@@ -73,6 +73,12 @@ When bumping the embedded core: update `Cargo.lock`, then **regenerate
    ("Record the pending CRAN submission (X.Y.Z, SHA ...)").
 5. After acceptance: `git push`, annotated tag `vX.Y.Z` at the submitted SHA,
    GitHub release with the NEWS entry.
+6. The pkgdown site (`milkway.github.io/dwg2geo-r`) rebuilds on every push to `main`
+   (`pkgdown` workflow), so the push in step 5 already publishes the new version and
+   NEWS. Its home page is `README.md`: reread the install section and badges for
+   statements the release made stale. Acceptance ("on its way to CRAN") comes hours
+   before the version shows on CRAN; `curl -s https://cran.r-project.org/incoming/pretest/`
+   and `https://crandb.r-pkg.org/dwg2geo` show where a submission is.
 
 ## Known check-result false positives
 
