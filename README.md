@@ -1,6 +1,7 @@
 # dwg2geo <img src="man/figures/logo.svg" align="right" height="139" alt="dwg2geo hex logo" />
 
 <!-- badges: start -->
+[![CRAN status](https://www.r-pkg.org/badges/version/dwg2geo)](https://CRAN.R-project.org/package=dwg2geo)
 [![R-CMD-check](https://github.com/milkway/dwg2geo-r/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/milkway/dwg2geo-r/actions/workflows/R-CMD-check.yaml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://milkway.github.io/dwg2geo-r/LICENSE.html)
 [![Website](https://img.shields.io/badge/pkgdown-milkway.github.io%2Fdwg2geo--r-8A2BE2.svg)](https://milkway.github.io/dwg2geo-r/)
@@ -28,9 +29,11 @@ What dwg2geo adds on top:
 ## Installation
 
 ``` r
-# install.packages("dwg2geo")  # once on CRAN
+# released version, from CRAN (binaries for macOS and Windows; installing
+# from source, as on Linux, needs Rust >= 1.85: https://rustup.rs)
+install.packages("dwg2geo")
 
-# development version (needs Rust >= 1.85: https://rustup.rs)
+# development version (always built from source, so it needs Rust too)
 pak::pak("milkway/dwg2geo-r")
 ```
 
