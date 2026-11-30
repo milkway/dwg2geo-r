@@ -1,5 +1,24 @@
-# dwg2geo (development version)
+# dwg2geo 0.2.5
 
+* Upgraded the embedded conversion core from dwg2geo 0.2.3 to 0.2.7 (which
+  reads 'DWG' with 'acadrust' 0.5.1). What changes in the results:
+  - Splines are sampled at every knot and each piece is subdivided until the
+    chord tolerance holds, so detail between closely spaced knots is no
+    longer stepped over; spline coordinates differ from earlier versions and
+    most splines need fewer points. Hatch boundaries with spline edges change
+    the same way.
+  - With `polygonize_closed = TRUE`, a closed path whose vertices are
+    collinear stays a line (with a warning) instead of becoming an invalid
+    zero-area polygon; zero-area `SOLID`/`3DFACE` entities and hatch loops
+    are skipped with a reason.
+  - `text_rotation_deg` of model-space `TEXT` with a non-default extrusion
+    (mirrored text) is now in the same frame as the coordinates.
+  - 'MTEXT' `\U+XXXX` escapes are decoded to the character.
+  - Errors reported by the 'DWG' reader while parsing appear in `$warnings`.
+* Drawings can no longer exhaust memory through block references: expansion
+  is capped at 10 million block-entity placements per drawing (a 'MINSERT'
+  grid or deeply nested blocks could describe billions); a reference past the
+  cap is reported in `$failed`.
 * Third-party credit: `DESCRIPTION` and the README now name 'acadrust' (by
   Hakan AK, MPL-2.0), the bundled library that reads the 'DWG' format, and
   record its author and the authors of the vendored 'Rust' crates as

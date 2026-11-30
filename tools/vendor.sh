@@ -2,7 +2,10 @@
 # Produce src/rust/vendor.tar.xz + vendor-config.toml for offline CRAN builds.
 # Run before building the CRAN submission tarball. Uses cargo-vendor-filterer
 # (platform-filtered, smaller archive) when installed, plain cargo vendor
-# otherwise.
+# otherwise. The crates' own tests and benches are left out: a dependency only
+# builds its library target, and with them the source tarball crosses the
+# 10 MB that the CRAN policy asks packages to stay under. Do not exclude
+# examples too: clap include_str!s its examples/ into the library docs.
 set -euo pipefail
 cd "$(dirname "$0")/../src/rust"
 rm -rf vendor .cargo
@@ -14,6 +17,8 @@ if command -v cargo-vendor-filterer >/dev/null 2>&1; then
     --platform=x86_64-pc-windows-gnu \
     --platform=x86_64-apple-darwin \
     --platform=aarch64-apple-darwin \
+    --exclude-crate-path "*#tests" \
+    --exclude-crate-path "*#benches" \
     vendor > vendor-config.toml
 else
   cargo vendor vendor > vendor-config.toml

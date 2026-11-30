@@ -32,138 +32,147 @@ copyright of its respective authors and is used under the terms of its
 license, as listed below. The copyright holders are recorded in DESCRIPTION
 (role "cph").
 
-crate                 version            license                                              copyright holder(s)
------                 -------            -------                                              -------------------
-acadrust              0.4.1              MPL-2.0                                              Hakan AK
-adler2                2.0.1              0BSD OR MIT OR Apache-2.0                            Jonas Schievink, oyvindln
-ahash                 0.8.12             MIT OR Apache-2.0                                    Tom Kaitchuck
-anstream              1.0.0              MIT OR Apache-2.0                                    Individual contributors
-anstyle               1.0.14             MIT OR Apache-2.0                                    Individual contributors
-anstyle-parse         1.0.0              MIT OR Apache-2.0                                    Individual contributors
-anstyle-query         1.1.5              MIT OR Apache-2.0                                    Individual contributors
-anstyle-wincon        3.0.11             MIT OR Apache-2.0                                    Individual contributors
-anyhow                1.0.104            MIT OR Apache-2.0                                    David Tolnay
-approx                0.5.1              Apache-2.0                                           Brendan Zabarauskas
-as-slice              0.1.5              MIT OR Apache-2.0                                    Jorge Aparicio
-atomic-polyfill       1.0.3              MIT OR Apache-2.0                                    Dario Nieuwenhuis
-autocfg               1.5.1              Apache-2.0 OR MIT                                    Josh Stone
-bitflags              2.13.1             MIT OR Apache-2.0                                    The Rust Project Developers
-block-buffer          0.10.4             MIT OR Apache-2.0                                    RustCrypto Developers
-bytemuck              1.25.2             Zlib OR Apache-2.0 OR MIT                            Lokathor
-byteorder             1.5.0              Unlicense OR MIT                                     Andrew Gallant
-cfg-if                1.0.4              MIT OR Apache-2.0                                    Alex Crichton
-clap                  4.6.4              MIT OR Apache-2.0                                    Individual contributors
-clap_builder          4.6.2              MIT OR Apache-2.0                                    Individual contributors
-clap_complete         4.6.7              MIT OR Apache-2.0                                    Individual contributors
-clap_derive           4.6.4              MIT OR Apache-2.0                                    Individual contributors
-clap_lex              1.1.0              MIT OR Apache-2.0                                    Individual contributors
-clap_mangen           0.3.0              MIT OR Apache-2.0                                    Individual contributors
-colorchoice           1.0.5              MIT OR Apache-2.0                                    Individual contributors
-cpufeatures           0.2.17             MIT OR Apache-2.0                                    RustCrypto Developers
-crc32fast             1.5.0              MIT OR Apache-2.0                                    Sam Rijs, Alex Crichton
-critical-section      1.2.0              MIT OR Apache-2.0                                    The critical-section contributors
-crypto-common         0.1.6              MIT OR Apache-2.0                                    RustCrypto Developers
-digest                0.10.7             MIT OR Apache-2.0                                    RustCrypto Developers
-dwg2geo               0.2.3              MIT                                                  André Leite, Raydonal Ospina, Hugo Vasconcelos, Diogo Bezerra (the package authors; LICENSE-MIT: "dwg2geo contributors")
-encoding_rs           0.8.35             (Apache-2.0 OR MIT) AND BSD-3-Clause                 Henri Sivonen, WHATWG (Apple, Google, Mozilla, Microsoft)
-equivalent            1.0.2              Apache-2.0 OR MIT                                    The equivalent contributors
-errno                 0.3.14             MIT OR Apache-2.0                                    Chris Wong, Dan Gohman
-extendr-api           0.9.0              MIT                                                  The extendr authors
-extendr-ffi           0.9.0              MIT                                                  The extendr authors
-extendr-macros        0.9.0              MIT                                                  The extendr authors
-fastrand              2.5.0              Apache-2.0 OR MIT                                    Stjepan Glavina
-flate2                1.1.9              MIT OR Apache-2.0                                    Alex Crichton, Josh Triplett
-generic-array         0.14.9             MIT                                                  Bartłomiej Kamiński, Aaron Trent
-generic-array         0.12.4             MIT                                                  Bartłomiej Kamiński, Aaron Trent
-generic-array         0.13.3             MIT                                                  Bartłomiej Kamiński, Aaron Trent
-geo-types             0.7.19             MIT OR Apache-2.0                                    The geo-types contributors
-geojson               1.0.0              MIT/Apache-2.0                                       The GeoRust Developers
-getrandom             0.4.3              MIT OR Apache-2.0                                    The Rand Project Developers
-getrandom             0.3.4              MIT OR Apache-2.0                                    The Rand Project Developers
-hash32                0.3.1              MIT OR Apache-2.0                                    Jorge Aparicio
-hash32                0.1.1              MIT OR Apache-2.0                                    Jorge Aparicio
-hash32                0.2.1              MIT OR Apache-2.0                                    Jorge Aparicio
-hashbrown             0.17.1             MIT OR Apache-2.0                                    Amanieu d'Antras
-heapless              0.8.0              MIT OR Apache-2.0                                    Jorge Aparicio, Per Lindgren, Emil Fresk
-heapless              0.6.1              MIT OR Apache-2.0                                    Jorge Aparicio, Per Lindgren
-heapless              0.7.17             MIT OR Apache-2.0                                    Jorge Aparicio, Per Lindgren, Emil Fresk
-heck                  0.5.0              MIT OR Apache-2.0                                    The Rust Project Developers
-indexmap              2.14.0             Apache-2.0 OR MIT                                    The indexmap contributors
-is_terminal_polyfill  1.70.2             MIT OR Apache-2.0                                    Individual contributors
-itoa                  1.0.18             MIT OR Apache-2.0                                    David Tolnay
-lazy_static           1.5.0              MIT OR Apache-2.0                                    Marvin Löbel
-libc                  0.2.189            MIT OR Apache-2.0                                    The Rust Project Developers
-libm                  0.2.16             MIT                                                  Alex Crichton, Amanieu d'Antras, Jorge Aparicio, Trevor Gross
-linux-raw-sys         0.12.1             Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT  Dan Gohman
-lock_api              0.4.14             MIT OR Apache-2.0                                    Amanieu d'Antras
-log                   0.4.33             MIT OR Apache-2.0                                    The Rust Project Developers
-matrixmultiply        0.3.11             MIT/Apache-2.0                                       bluss, R. Janis Goldschmidt
-memchr                2.8.3              Unlicense OR MIT                                     Andrew Gallant, bluss
-minimal-lexical       0.2.1              MIT/Apache-2.0                                       Alex Huszagh
-miniz_oxide           0.8.9              MIT OR Zlib OR Apache-2.0                            Frommi, oyvindln, Rich Geldreich
-nalgebra              0.32.6             BSD-3-Clause                                         Sébastien Crozet
-nalgebra-macros       0.2.2              Apache-2.0                                           Andreas Longva, Sébastien Crozet
-nom                   7.1.3              MIT                                                  Geoffroy Couprie
-num-complex           0.4.6              MIT OR Apache-2.0                                    The Rust Project Developers
-num-integer           0.1.46             MIT OR Apache-2.0                                    The Rust Project Developers
-num-rational          0.4.2              MIT OR Apache-2.0                                    The Rust Project Developers
-num-traits            0.2.19             MIT OR Apache-2.0                                    The Rust Project Developers
-once_cell             1.21.4             MIT OR Apache-2.0                                    Aleksey Kladov
-once_cell_polyfill    1.70.2             MIT OR Apache-2.0                                    Individual contributors
-paste                 1.0.15             MIT OR Apache-2.0                                    David Tolnay
-pdqselect             0.1.0              Apache-2.0/MIT                                       Counter-Weight
-proc-macro2           1.0.107            MIT OR Apache-2.0                                    David Tolnay, Alex Crichton
-quote                 1.0.47             MIT OR Apache-2.0                                    David Tolnay
-r-efi                 6.0.0              MIT OR Apache-2.0 OR LGPL-2.1-or-later               The r-efi contributors
-r-efi                 5.3.0              MIT OR Apache-2.0 OR LGPL-2.1-or-later               The r-efi contributors
-rawpointer            0.2.1              MIT/Apache-2.0                                       bluss
-readonly              0.2.14             MIT OR Apache-2.0                                    David Tolnay
-roff                  1.1.1              MIT OR Apache-2.0                                    Individual contributors
-rstar                 0.12.2             MIT OR Apache-2.0                                    Stefan Altmayer, The Georust Developers
-rstar                 0.10.0             MIT OR Apache-2.0                                    Stefan Altmayer, The Georust Developers
-rstar                 0.11.0             MIT OR Apache-2.0                                    Stefan Altmayer, The Georust Developers
-rstar                 0.8.4              MIT/Apache-2.0                                       Stefan Altmayer
-rstar                 0.9.3              MIT/Apache-2.0                                       Stefan Altmayer, The Georust Developers
-rustc_version         0.4.1              MIT OR Apache-2.0                                    The Rust Project Developers
-rustix                1.1.4              Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT  Dan Gohman, Jakub Konka
-ryu                   1.0.23             Apache-2.0 OR BSL-1.0                                David Tolnay
-safe_arch             0.7.4              Zlib OR Apache-2.0 OR MIT                            Lokathor
-scopeguard            1.2.0              MIT OR Apache-2.0                                    bluss
-semver                1.0.28             MIT OR Apache-2.0                                    David Tolnay
-serde                 1.0.229            MIT OR Apache-2.0                                    Erick Tryzelaar, David Tolnay
-serde_core            1.0.229            MIT OR Apache-2.0                                    Erick Tryzelaar, David Tolnay
-serde_derive          1.0.229            MIT OR Apache-2.0                                    Erick Tryzelaar, David Tolnay
-serde_json            1.0.151            MIT OR Apache-2.0                                    Erick Tryzelaar, David Tolnay
-sha2                  0.10.9             MIT OR Apache-2.0                                    RustCrypto Developers
-simba                 0.8.1              Apache-2.0                                           sebcrozet
-simd-adler32          0.3.10             MIT                                                  Marvin Countryman
-smallvec              1.15.2             MIT OR Apache-2.0                                    The Servo Project Developers
-spin                  0.9.9              MIT                                                  Mathijs van de Nes, John Ericson, Joshua Barretto
-stable_deref_trait    1.2.1              MIT OR Apache-2.0                                    Robert Grosse
-strsim                0.11.1             MIT                                                  Danny Guo, maxbachmann
-syn                   3.0.3              MIT OR Apache-2.0                                    David Tolnay
-syn                   2.0.119            MIT OR Apache-2.0                                    David Tolnay
-tempfile              3.27.0             MIT OR Apache-2.0                                    Steven Allen, The Rust Project Developers, Ashley Mannix, Jason White
-thiserror             2.0.19             MIT OR Apache-2.0                                    David Tolnay
-thiserror             1.0.69             MIT OR Apache-2.0                                    David Tolnay
-thiserror-impl        2.0.19             MIT OR Apache-2.0                                    David Tolnay
-thiserror-impl        1.0.69             MIT OR Apache-2.0                                    David Tolnay
-tinyvec               1.12.0             Zlib OR Apache-2.0 OR MIT                            Lokathor
-tinyvec_macros        0.1.1              MIT OR Apache-2.0 OR Zlib                            Soveu
-typenum               1.20.1             MIT OR Apache-2.0                                    Paho Lurie-Gregg
-unicode-ident         1.0.24             (MIT OR Apache-2.0) AND Unicode-3.0                  David Tolnay, Unicode, Inc.
-utf8parse             0.2.2              Apache-2.0 OR MIT                                    Joe Wilm, Christian Duerr
-version_check         0.9.5              MIT/Apache-2.0                                       Sergio Benitez
-wasip2                1.0.4+wasi-0.2.12  Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT  The wasip2 contributors
-wide                  0.7.33             Zlib OR Apache-2.0 OR MIT                            Lokathor
-windows-link          0.2.1              MIT OR Apache-2.0                                    Microsoft Corporation
-windows-sys           0.61.2             MIT OR Apache-2.0                                    Microsoft Corporation
-wit-bindgen           0.57.1             Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT  Alex Crichton
-zerocopy              0.8.55             BSD-2-Clause OR Apache-2.0 OR MIT                    Joshua Liebow-Feeser, Jack Wrenn
-zerocopy-derive       0.8.55             BSD-2-Clause OR Apache-2.0 OR MIT                    Joshua Liebow-Feeser, Jack Wrenn
-zmij                  1.0.23             MIT                                                  David Tolnay
+crate                       version            license                                              copyright holder(s)
+-----                       -------            -------                                              -------------------
+acadrust                    0.5.1              MPL-2.0                                              Hakan AK
+adler2                      2.0.1              0BSD OR MIT OR Apache-2.0                            Jonas Schievink, oyvindln
+ahash                       0.8.12             MIT OR Apache-2.0                                    Tom Kaitchuck
+anstream                    1.0.0              MIT OR Apache-2.0                                    Individual contributors
+anstyle                     1.0.14             MIT OR Apache-2.0                                    Individual contributors
+anstyle-parse               1.0.0              MIT OR Apache-2.0                                    Individual contributors
+anstyle-query               1.1.5              MIT OR Apache-2.0                                    Individual contributors
+anstyle-wincon              3.0.11             MIT OR Apache-2.0                                    Individual contributors
+anyhow                      1.0.104            MIT OR Apache-2.0                                    David Tolnay
+approx                      0.5.1              Apache-2.0                                           Brendan Zabarauskas
+as-slice                    0.1.5              MIT OR Apache-2.0                                    Jorge Aparicio
+atomic-polyfill             1.0.3              MIT OR Apache-2.0                                    Dario Nieuwenhuis
+autocfg                     1.5.1              Apache-2.0 OR MIT                                    Josh Stone
+bitflags                    2.13.1             MIT OR Apache-2.0                                    The Rust Project Developers
+block-buffer                0.10.4             MIT OR Apache-2.0                                    RustCrypto Developers
+bumpalo                     3.20.4             MIT OR Apache-2.0                                    Nick Fitzgerald
+byteorder                   1.5.0              Unlicense OR MIT                                     Andrew Gallant
+cfg-if                      1.0.4              MIT OR Apache-2.0                                    Alex Crichton
+clap                        4.6.4              MIT OR Apache-2.0                                    Individual contributors
+clap_builder                4.6.2              MIT OR Apache-2.0                                    Individual contributors
+clap_complete               4.6.7              MIT OR Apache-2.0                                    Individual contributors
+clap_derive                 4.6.4              MIT OR Apache-2.0                                    Individual contributors
+clap_lex                    1.1.0              MIT OR Apache-2.0                                    Individual contributors
+clap_mangen                 0.3.0              MIT OR Apache-2.0                                    Individual contributors
+colorchoice                 1.0.5              MIT OR Apache-2.0                                    Individual contributors
+cpufeatures                 0.2.17             MIT OR Apache-2.0                                    RustCrypto Developers
+crc32fast                   1.5.0              MIT OR Apache-2.0                                    Sam Rijs, Alex Crichton
+critical-section            1.2.0              MIT OR Apache-2.0                                    The critical-section contributors
+crossbeam-deque             0.8.8              MIT OR Apache-2.0                                    The Crossbeam Project Developers
+crossbeam-epoch             0.9.21             MIT OR Apache-2.0                                    The Crossbeam Project Developers
+crossbeam-utils             0.8.23             MIT OR Apache-2.0                                    The Crossbeam Project Developers
+crypto-common               0.1.6              MIT OR Apache-2.0                                    RustCrypto Developers
+digest                      0.10.7             MIT OR Apache-2.0                                    RustCrypto Developers
+dwg2geo                     0.2.7              MIT                                                  André Leite, Raydonal Ospina, Hugo Vasconcelos, Diogo Bezerra (the package authors; LICENSE-MIT: "dwg2geo contributors")
+either                      1.19.0             MIT OR Apache-2.0                                    The either contributors
+encoding_rs                 0.8.35             (Apache-2.0 OR MIT) AND BSD-3-Clause                 Henri Sivonen, WHATWG (Apple, Google, Mozilla, Microsoft)
+equivalent                  1.0.2              Apache-2.0 OR MIT                                    The equivalent contributors
+errno                       0.3.14             MIT OR Apache-2.0                                    Chris Wong, Dan Gohman
+extendr-api                 0.9.0              MIT                                                  The extendr authors
+extendr-ffi                 0.9.0              MIT                                                  The extendr authors
+extendr-macros              0.9.0              MIT                                                  The extendr authors
+fastrand                    2.5.0              Apache-2.0 OR MIT                                    Stjepan Glavina
+flate2                      1.1.9              MIT OR Apache-2.0                                    Alex Crichton, Josh Triplett
+futures-core                0.3.34             MIT OR Apache-2.0                                    The futures-core contributors
+futures-task                0.3.34             MIT OR Apache-2.0                                    The futures-task contributors
+futures-util                0.3.34             MIT OR Apache-2.0                                    The futures-util contributors
+generic-array               0.14.9             MIT                                                  Bartłomiej Kamiński, Aaron Trent
+generic-array               0.12.4             MIT                                                  Bartłomiej Kamiński, Aaron Trent
+generic-array               0.13.3             MIT                                                  Bartłomiej Kamiński, Aaron Trent
+geo-types                   0.7.19             MIT OR Apache-2.0                                    The geo-types contributors
+geojson                     1.0.0              MIT/Apache-2.0                                       The GeoRust Developers
+getrandom                   0.4.3              MIT OR Apache-2.0                                    The Rand Project Developers
+getrandom                   0.3.4              MIT OR Apache-2.0                                    The Rand Project Developers
+hash32                      0.3.1              MIT OR Apache-2.0                                    Jorge Aparicio
+hash32                      0.1.1              MIT OR Apache-2.0                                    Jorge Aparicio
+hash32                      0.2.1              MIT OR Apache-2.0                                    Jorge Aparicio
+hashbrown                   0.17.1             MIT OR Apache-2.0                                    Amanieu d'Antras
+heapless                    0.8.0              MIT OR Apache-2.0                                    Jorge Aparicio, Per Lindgren, Emil Fresk
+heapless                    0.6.1              MIT OR Apache-2.0                                    Jorge Aparicio, Per Lindgren
+heapless                    0.7.17             MIT OR Apache-2.0                                    Jorge Aparicio, Per Lindgren, Emil Fresk
+heck                        0.5.0              MIT OR Apache-2.0                                    The Rust Project Developers
+indexmap                    2.14.0             Apache-2.0 OR MIT                                    The indexmap contributors
+is_terminal_polyfill        1.70.2             MIT OR Apache-2.0                                    Individual contributors
+itoa                        1.0.18             MIT OR Apache-2.0                                    David Tolnay
+js-sys                      0.3.107            MIT OR Apache-2.0                                    The wasm-bindgen Developers
+lazy_static                 1.5.0              MIT OR Apache-2.0                                    Marvin Löbel
+libc                        0.2.189            MIT OR Apache-2.0                                    The Rust Project Developers
+libm                        0.2.16             MIT                                                  Alex Crichton, Amanieu d'Antras, Jorge Aparicio, Trevor Gross
+linux-raw-sys               0.12.1             Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT  Dan Gohman
+lock_api                    0.4.14             MIT OR Apache-2.0                                    Amanieu d'Antras
+log                         0.4.33             MIT OR Apache-2.0                                    The Rust Project Developers
+memchr                      2.8.3              Unlicense OR MIT                                     Andrew Gallant, bluss
+memmap2                     0.9.12             MIT OR Apache-2.0                                    Dan Burkert, Yevhenii Reizner, The Contributors
+minimal-lexical             0.2.1              MIT/Apache-2.0                                       Alex Huszagh
+miniz_oxide                 0.8.9              MIT OR Zlib OR Apache-2.0                            Frommi, oyvindln, Rich Geldreich
+nom                         7.1.3              MIT                                                  Geoffroy Couprie
+num-traits                  0.2.19             MIT OR Apache-2.0                                    The Rust Project Developers
+once_cell                   1.21.4             MIT OR Apache-2.0                                    Aleksey Kladov
+once_cell_polyfill          1.70.2             MIT OR Apache-2.0                                    Individual contributors
+paste                       1.0.15             MIT OR Apache-2.0                                    David Tolnay
+pdqselect                   0.1.0              Apache-2.0/MIT                                       Counter-Weight
+pin-project-lite            0.2.18             Apache-2.0 OR MIT                                    The pin-project-lite contributors
+proc-macro2                 1.0.107            MIT OR Apache-2.0                                    David Tolnay, Alex Crichton
+quote                       1.0.47             MIT OR Apache-2.0                                    David Tolnay
+r-efi                       6.0.0              MIT OR Apache-2.0 OR LGPL-2.1-or-later               The r-efi contributors
+r-efi                       5.3.0              MIT OR Apache-2.0 OR LGPL-2.1-or-later               The r-efi contributors
+rayon                       1.12.0             MIT OR Apache-2.0                                    The Rust Project Developers
+rayon-core                  1.13.0             MIT OR Apache-2.0                                    The Rust Project Developers
+readonly                    0.2.14             MIT OR Apache-2.0                                    David Tolnay
+roff                        1.1.1              MIT OR Apache-2.0                                    Individual contributors
+rstar                       0.12.2             MIT OR Apache-2.0                                    Stefan Altmayer, The Georust Developers
+rstar                       0.10.0             MIT OR Apache-2.0                                    Stefan Altmayer, The Georust Developers
+rstar                       0.11.0             MIT OR Apache-2.0                                    Stefan Altmayer, The Georust Developers
+rstar                       0.8.4              MIT/Apache-2.0                                       Stefan Altmayer
+rstar                       0.9.3              MIT/Apache-2.0                                       Stefan Altmayer, The Georust Developers
+rustc_version               0.4.1              MIT OR Apache-2.0                                    The Rust Project Developers
+rustix                      1.1.4              Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT  Dan Gohman, Jakub Konka
+rustversion                 1.0.23             MIT OR Apache-2.0                                    David Tolnay
+ryu                         1.0.23             Apache-2.0 OR BSL-1.0                                David Tolnay
+scopeguard                  1.2.0              MIT OR Apache-2.0                                    bluss
+semver                      1.0.28             MIT OR Apache-2.0                                    David Tolnay
+serde                       1.0.229            MIT OR Apache-2.0                                    Erick Tryzelaar, David Tolnay
+serde_core                  1.0.229            MIT OR Apache-2.0                                    Erick Tryzelaar, David Tolnay
+serde_derive                1.0.229            MIT OR Apache-2.0                                    Erick Tryzelaar, David Tolnay
+serde_json                  1.0.151            MIT OR Apache-2.0                                    Erick Tryzelaar, David Tolnay
+sha2                        0.10.9             MIT OR Apache-2.0                                    RustCrypto Developers
+simd-adler32                0.3.10             MIT                                                  Marvin Countryman
+slab                        0.4.12             MIT                                                  Carl Lerche
+smallvec                    1.15.2             MIT OR Apache-2.0                                    The Servo Project Developers
+spin                        0.9.9              MIT                                                  Mathijs van de Nes, John Ericson, Joshua Barretto
+stable_deref_trait          1.2.1              MIT OR Apache-2.0                                    Robert Grosse
+strsim                      0.11.1             MIT                                                  Danny Guo, maxbachmann
+syn                         3.0.3              MIT OR Apache-2.0                                    David Tolnay
+syn                         2.0.119            MIT OR Apache-2.0                                    David Tolnay
+tempfile                    3.27.0             MIT OR Apache-2.0                                    Steven Allen, The Rust Project Developers, Ashley Mannix, Jason White
+thiserror                   2.0.19             MIT OR Apache-2.0                                    David Tolnay
+thiserror                   1.0.69             MIT OR Apache-2.0                                    David Tolnay
+thiserror-impl              2.0.19             MIT OR Apache-2.0                                    David Tolnay
+thiserror-impl              1.0.69             MIT OR Apache-2.0                                    David Tolnay
+tinyvec                     1.12.0             Zlib OR Apache-2.0 OR MIT                            Lokathor
+tinyvec_macros              0.1.1              MIT OR Apache-2.0 OR Zlib                            Soveu
+typenum                     1.20.1             MIT OR Apache-2.0                                    Paho Lurie-Gregg
+unicode-ident               1.0.24             (MIT OR Apache-2.0) AND Unicode-3.0                  David Tolnay, Unicode, Inc.
+utf8parse                   0.2.2              Apache-2.0 OR MIT                                    Joe Wilm, Christian Duerr
+version_check               0.9.5              MIT/Apache-2.0                                       Sergio Benitez
+wasip2                      1.0.4+wasi-0.2.12  Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT  The wasip2 contributors
+wasm-bindgen                0.2.130            MIT OR Apache-2.0                                    The wasm-bindgen Developers
+wasm-bindgen-macro          0.2.130            MIT OR Apache-2.0                                    The wasm-bindgen Developers
+wasm-bindgen-macro-support  0.2.130            MIT OR Apache-2.0                                    The wasm-bindgen Developers
+wasm-bindgen-shared         0.2.130            MIT OR Apache-2.0                                    The wasm-bindgen Developers
+web-time                    1.1.0              MIT OR Apache-2.0                                    dAxpeDDa
+windows-link                0.2.1              MIT OR Apache-2.0                                    Microsoft Corporation
+windows-sys                 0.61.2             MIT OR Apache-2.0                                    Microsoft Corporation
+wit-bindgen                 0.57.1             Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT  Alex Crichton
+zerocopy                    0.8.55             BSD-2-Clause OR Apache-2.0 OR MIT                    Joshua Liebow-Feeser, Jack Wrenn
+zerocopy-derive             0.8.55             BSD-2-Clause OR Apache-2.0 OR MIT                    Joshua Liebow-Feeser, Jack Wrenn
+zmij                        1.0.23             MIT                                                  David Tolnay
 
-128 crates. Name, version and license are those declared in each crate's
+137 crates. Name, version and license are those declared in each crate's
 Cargo.toml; the holders are the crate's declared `authors` or, when it declares
 none, the names in the copyright lines of its license files ("The <crate>
 contributors" when neither exists).

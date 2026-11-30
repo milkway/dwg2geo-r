@@ -11,7 +11,7 @@ accompany redistributions.
 1. acadrust (DWG/DXF reader)
 ----------------------------
 
-acadrust (DWG/DXF reader) 0.4.1
+acadrust (DWG/DXF reader) 0.5.1
   https://github.com/hakanaktt/acadrust
   License: MPL-2.0
 
@@ -33,7 +33,7 @@ acadrust (DWG/DXF reader) 0.4.1
 2. Crates used under the MIT license
 ------------------------------------
 
-120 of the 128 vendored crates are licensed under MIT, alone or as one of
+132 of the 137 vendored crates are licensed under MIT, alone or as one of
 several alternatives; they are used under MIT. Their copyright holders are
 listed in inst/AUTHORS and each crate's own copyright notice travels with its
 source in src/rust/vendor.tar.xz. The permission notice common to all of them
@@ -127,19 +127,6 @@ encoding_rs 0.8.35
     OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
     OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-nalgebra 0.32.6
-  https://github.com/dimforge/nalgebra
-  License: BSD-3-Clause
-  Copyright holder(s): Sébastien Crozet
-  Note: the crate's Cargo.toml declares BSD-3-Clause, while the LICENSE file it ships is the Apache License 2.0.
-  nalgebra/LICENSE: Apache License 2.0, text in section 4 (the crate's own copy is in the tarball); its appendix names: Sébastien Crozet
-
-nalgebra-macros 0.2.2
-  https://github.com/dimforge/nalgebra
-  License: Apache-2.0
-  Copyright holder(s): Andreas Longva, Sébastien Crozet
-  nalgebra-macros/LICENSE: link to the ../LICENSE of the crate's workspace (Apache-2.0; text in section 4)
-
 ryu 1.0.23
   https://github.com/dtolnay/ryu
   License: Apache-2.0 OR BSL-1.0
@@ -172,12 +159,6 @@ ryu 1.0.23
     FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE,
     ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
     DEALINGS IN THE SOFTWARE.
-
-simba 0.8.1
-  https://github.com/dimforge/simba
-  License: Apache-2.0
-  Copyright holder(s): sebcrozet
-  simba/LICENSE: Apache License 2.0, text in section 4 (the crate's own copy is in the tarball); its appendix names: Sébastien Crozet
 
 unicode-ident 1.0.24
   https://github.com/dtolnay/unicode-ident
