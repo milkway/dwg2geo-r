@@ -48,6 +48,16 @@ which triggers an R CMD check WARNING ("GNU extensions in Makefiles").
 When bumping the embedded core: update `Cargo.lock`, then **regenerate
 `vendor.tar.xz`** — the archive, not the lockfile, is what CRAN builds.
 
+- In `src/rust`: `cargo update -p dwg2geo --precise X.Y.Z`, then pin acadrust to the
+  version in the core repo's own `Cargo.lock` (`cargo update -p acadrust --precise
+  0.5.1` for core 0.2.7). The published crate carries no lockfile, so cargo otherwise
+  resolves a newer acadrust than the one the core's golden tests ran against.
+- `vendor.sh` excludes the crates' `tests/` and `benches/` (`--exclude-crate-path`);
+  without that the tarball reached 10.02 MB with core 0.2.7, over the 10 MB the CRAN
+  policy asks for (9.4 MB with it). Do **not** exclude `examples/`: clap
+  `include_str!`s its examples into the library and the offline build fails. Any new
+  exclusion is only proven by the offline build inside `R CMD check` on the tarball.
+
 ## Release checklist
 
 1. Bump `Version:` in DESCRIPTION; update NEWS.md and cran-comments.md.
@@ -56,7 +66,10 @@ When bumping the embedded core: update `Cargo.lock`, then **regenerate
    (not the source dir). Expect 0 errors / 0 warnings; local-only NOTE about
    HTML Tidy is the machine, not the package.
 4. Submit with `devtools::submit_cran()` (interactive; confirm the email CRAN
-   sends to the maintainer address). Commit the updated `CRAN-SUBMISSION`
+   sends to the maintainer address). From a non-interactive session, commit first
+   and upload the tarball that passed the check:
+   `pkg <- devtools::as.package("."); devtools:::upload_cran(pkg, "<tarball>");
+   usethis::with_project(pkg$path, devtools:::flag_release(pkg))`. Commit the updated `CRAN-SUBMISSION`
    ("Record the pending CRAN submission (X.Y.Z, SHA ...)").
 5. After acceptance: `git push`, annotated tag `vX.Y.Z` at the submitted SHA,
    GitHub release with the NEWS entry.
